@@ -1,0 +1,7 @@
+# Estructura de GitIgnore para Clouds Fx
+.DS_Store
+Thumbs.db
+node_modules/
+.sass-cache/
+*.css.map
+.vscode/
