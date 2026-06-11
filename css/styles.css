@@ -1,5 +1,5 @@
 /* Compiled CSS for Clouds Fx */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=El+Messiri:wght@600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap');
 
 /* --- ANIMACIONES CSS --- */
 @keyframes float {
@@ -101,7 +101,7 @@ a:hover {
 }
 
 .navbar-custom .navbar-brand {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cinzel', serif;
   font-size: 1.6rem;
   font-weight: 700;
   background: linear-gradient(135deg, #e5c158 0%, #d4af37 50%, #aa841c 100%);
@@ -1490,7 +1490,7 @@ a:hover {
 }
 
 .footer-custom .footer-logo {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cinzel', serif;
   font-size: 1.8rem;
   background: linear-gradient(135deg, #e5c158 0%, #d4af37 50%, #aa841c 100%);
   -webkit-background-clip: text;

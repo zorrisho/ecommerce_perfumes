@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=El+Messiri:wght@600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap');
+
 @import 'variables';
 @import 'mixins';
 @import 'animations';
@@ -55,7 +57,7 @@ a {
   z-index: 1000;
 
   .navbar-brand {
-    font-family: $font-title;
+    font-family: $font-logo;
     font-size: 1.6rem;
     font-weight: 700;
     @include text-gold-gradient;
@@ -1218,7 +1220,7 @@ a {
   padding: $spacing-lg 0 $spacing-md 0;
   
   .footer-logo {
-    font-family: $font-title;
+    font-family: $font-logo;
     font-size: 1.8rem;
     @include text-gold-gradient;
     font-weight: 700;
