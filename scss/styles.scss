@@ -1295,3 +1295,33 @@ a {
     text-align: center;
   }
 }
+
+
+// --- CENTRO DE SOPORTE ---
+#support-main-content {
+  .text-muted {
+    color: rgba(255, 255, 255, 0.8) !important; // Aumentar visibilidad del texto secundario
+  }
+  
+  .accordion-button:not(.collapsed) {
+    background-color: rgba(212, 175, 55, 0.1);
+    color: $gold-light;
+  }
+  
+  .nav-pills .nav-link {
+    color: $text-white;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+    
+    &:hover {
+      color: $gold;
+      border-color: rgba(212, 175, 55, 0.2);
+    }
+    
+    &.active {
+      background-color: $gold;
+      color: $bg-dark;
+      font-weight: 600;
+    }
+  }
+}

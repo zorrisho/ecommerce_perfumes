@@ -1567,3 +1567,31 @@ a:hover {
   font-size: 0.8rem;
   text-align: center;
 }
+
+
+/* --- CENTRO DE SOPORTE --- */
+#support-main-content .text-muted {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+#support-main-content .accordion-button:not(.collapsed) {
+  background-color: rgba(212, 175, 55, 0.1);
+  color: #e5c158;
+}
+
+#support-main-content .nav-pills .nav-link {
+  color: #ffffff;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+#support-main-content .nav-pills .nav-link:hover {
+  color: #d4af37;
+  border-color: rgba(212, 175, 55, 0.2);
+}
+
+#support-main-content .nav-pills .nav-link.active {
+  background-color: #d4af37;
+  color: #08080c;
+  font-weight: 600;
+}
